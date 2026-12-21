@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-21",
   "note": "قائمة التعريبات العربية المتوفرة للألعاب. XP IBRA يقراها من raw.githubusercontent.com ويحفظ نسخة محلية 6 ساعات. الروابط فقط — لا تُرفع ملفات التعريب هنا. شرح الحقول في arabic.schema.json و(طريقة إضافة تعريب للقائمة.txt).",
   "games": [
     {
@@ -51,6 +51,31 @@
           "installTo": "%APPDATA%\\SlayTheSpire2\\localization_override",
           "installZip": "https://github.com/ibrahim828282/STS2-Arabic/releases/download/v1.0/STS2-Arabic-v1.0.zip",
           "installNote": "من إعدادات اللعبة خلّ اللغة English، وأعد تشغيل اللعبة."
+        }
+      ]
+    },
+    {
+      "appid": "1721470",
+      "name": "Poppy Playtime",
+      "nexusDomain": null,
+      "translations": [
+        {
+          "name": "تعريب XP IBRA — الفصل الخامس",
+          "translator": "Xp_Ibra (XP IBRA)",
+          "page": "https://github.com/ibrahim828282/PoppyPlaytime-Arabic",
+          "type": "files",
+          "gameBuild": "21905565",
+          "version": "1.0",
+          "updated": "2026-12-21",
+          "stats": "github:ibrahim828282/PoppyPlaytime-Arabic",
+          "download": "https://github.com/ibrahim828282/PoppyPlaytime-Arabic/releases/download/v1.0/XPIbraArabic-PoppyPlaytime-Ch5-v1.0.zip",
+          "sha256url": "https://raw.githubusercontent.com/ibrahim828282/PoppyPlaytime-Arabic/v1.0/SHA256SUMS",
+          "proxyDll": true,
+          "replacesFiles": false,
+          "installer": false,
+          "site": "GitHub",
+          "searchUrl": "https://github.com/ibrahim828282/PoppyPlaytime-Arabic/releases",
+          "installNote": "تعريب يعمل أثناء اللعب (UE4SS). عند التشغيل اختر الفصل الخامس من مُنتقي الفصول. ملفات اللعبة الأصلية لا تُمَسّ. لإزالة كل الأثر نهائياً: احذف مجلد Chapter5\\ch5_pro\\Binaries\\Win64\\ue4ss أو استخدم «التحقق من سلامة الملفات» في ستيم."
         }
       ]
     }
